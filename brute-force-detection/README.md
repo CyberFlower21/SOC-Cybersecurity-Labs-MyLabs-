@@ -1,5 +1,4 @@
-# detect who change password
-
+# brute-force-detection
 - **Platform:** Win10_VMware
 - **Category / Track:** SOC Fundamentals / Blue Team
 - **Date:** 2026-12-19
